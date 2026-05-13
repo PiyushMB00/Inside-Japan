@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Japanese Culture | Inside Japan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Noto+Sans+JP:wght@400;700&family=Cinzel:wght@700&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <style>
+        .culture-hero {
+            padding: 150px 10% 50px;
+            background: var(--soft-pink);
+        }
+        .content-section {
+            padding: 50px 10%;
+        }
+        .topic-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <nav id="mainNav">
+        <div class="logo"><span class="black">Inside</span> <span class="red">Japan</span></div>
+        <div class="nav-links">
+            <a href="/" class="nav-link">Home</a>
+            <a href="/culture" class="nav-link">Culture</a>
+            <a href="/history" class="nav-link">History</a>
+            <a href="/technology" class="nav-link">Technology</a>
+            <a href="/education" class="nav-link">Education</a>
+            <a href="/daily-life" class="nav-link">Life</a>
+            <a href="/japanese-language" class="nav-link">Language</a>
+            <a href="/explore-japan" class="nav-link">Explore</a>
+        </div>
+    </nav>
+
+    <header class="culture-hero">
+        <h1>Culture & Traditions</h1>
+        <p>Understanding the soul of Japan through its customs and values.</p>
+    </header>
+
+    <section class="content-section">
+        <div class="topic-grid">
+            <div>
+                <h2>Etiquette & Respect</h2>
+                <p>Bowing is more than just a greeting; it's an art form expressing gratitude, respect, and apology. Learn the nuances of the 'ojigi'.</p>
+            </div>
+            <div>
+                <h2>Food Culture</h2>
+                <p>Washoku (traditional Japanese cuisine) is recognized by UNESCO. It emphasizes seasonality, balance, and visual harmony.</p>
+            </div>
+            <div>
+                <h2>Festivals (Matsuri)</h2>
+                <p>Japanese life is marked by seasonal festivals, from the quiet beauty of Cherry Blossom viewing to the energy of Gion Matsuri.</p>
+            </div>
+            <div>
+                <h2>The Way of Tea</h2>
+                <p>The tea ceremony (Chado) is a spiritual practice of mindfulness and hospitality, rooted in Zen Buddhism.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Inside Japan Project</p>
+    </footer>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

@@ -1,5 +1,3 @@
-# Inside-Japan
-
 # Inside Japan
 
 ### Everything You Need to Know About Japan
@@ -105,9 +103,10 @@ Avoid:
 ## Primary Colors
 
 * White
-* Black
+* Light Pink
 * Soft red accents
 * Neutral gray
+* Colors Mostly Visible in Japan
 
 ## Accent Inspirations
 
@@ -305,8 +304,6 @@ This section may integrate or connect with KizunaSutra.
 
 ---
 
-# Suggested Interactive Features
-
 ## Priority Features
 
 ### 1. Interactive Japan Map
@@ -339,15 +336,9 @@ Simple Japanese learning tools.
 * CSS
 * JavaScript
 
-Optional:
-
-* React
-* Tailwind CSS
-* Framer Motion
-
 ---
 
-# Recommended Development Strategy
+<!-- # Recommended Development Strategy
 
 ## Phase 1 (Version 1)
 
@@ -385,7 +376,7 @@ Potential Future Features
 * Community contributions
 * Multiple language support
 
----
+--- -->
 
 # UI/UX Guidelines
 
@@ -407,31 +398,31 @@ Potential Future Features
 
 ---
 
-# Folder Structure Suggestion
+# Folder Structure
 
 ```plaintext
 Inside-Japan/
+├──static/
+│   ├──css/
+│   ├──js/
+│   ├──data/
+│   ├──assets/
+│       ├──images/
+│       ├──videos/
+│       ├──icons/
 │
-├── index.html
-├── css/
-├── js/
-├── assets/
-│   ├── images/
-│   ├── videos/
-│   ├── icons/
+├──templates/
+│   ├──culture.html
+│   ├──history.html
+│   ├──technology.html
+│   ├──education.html
+│   ├──daily-life.html
+│   ├──japanese-language.html
+│   ├──explore-japan.html
 │
-├── pages/
-│   ├── culture.html
-│   ├── history.html
-│   ├── technology.html
-│   ├── education.html
-│   ├── daily-life.html
-│   ├── japanese-language.html
-│   ├── explore-japan.html
-│
-├── data/
-├── components/
-└── README.md
+├──app.py
+├──components/
+└──README.md
 ```
 
 ---
@@ -461,23 +452,6 @@ Inside-Japan/
 # Long-Term Vision
 
 The long-term goal is to make Inside Japan a rich educational experience that helps users genuinely understand Japanese culture, society, innovation, and daily life through interactive and visually engaging web experiences.
-
----
-
-# Current Development Status
-
-## Completed
-
-* Project concept finalized
-* Branding direction finalized
-* Structure planning started
-
-## In Progress
-
-* UI/UX planning
-* Section organization
-* Content research
-* Interactive feature planning
 
 ---
 

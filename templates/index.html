@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inside Japan | Explore Beyond the Surface</title>
+    <meta name="description" content="Explore Japan beyond tourism, stereotypes, and surface-level information. Discover Japanese culture, history, and technology.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Noto+Sans+JP:wght@400;700&family=Cinzel:wght@700&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav id="mainNav">
+        <div class="logo"><span class="black">Inside</span> <span class="red">Japan</span></div>
+        <div class="nav-links">
+            <a href="/" class="nav-link">Home</a>
+            <a href="/culture" class="nav-link">Culture</a>
+            <a href="/history" class="nav-link">History</a>
+            <a href="/technology" class="nav-link">Technology</a>
+            <a href="/education" class="nav-link">Education</a>
+            <a href="/daily-life" class="nav-link">Life</a>
+            <a href="/japanese-language" class="nav-link">Language</a>
+            <a href="/explore-japan" class="nav-link">Explore</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1 class="fade-in">INSIDE JAPAN</h1>
+        <p class="fade-in">Explore Japan beyond tourism, beyond stereotypes, and beyond surface-level information.</p>
+        <a href="#explore" class="btn fade-in">Start Exploring</a>
+    </section>
+
+    <section id="explore" class="categories">
+        <div class="section-title">
+            <h2>Core Pillars</h2>
+            <p>Dive deep into the essence of Japanese society.</p>
+        </div>
+        <div class="grid">
+            <div class="card" onclick="window.location.href='/culture'">
+                <div class="card-inner">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1/1559.png" alt="Culture" class="card-icon-img">
+                    <h3>Culture</h3>
+                    <p>Immerse in traditions, art, and spirituality.</p>
+                    <div class="card-btn">Learn More</div>
+                </div>
+            </div>
+            <div class="card" onclick="window.location.href='/history'">
+                <div class="card-inner">
+                    <img src="https://cdn-icons-png.flaticon.com/512/7416/7416977.png" alt="History" class="card-icon-img">
+                    <h3>History</h3>
+                    <p>From Samurai eras to modern recovery.</p>
+                    <div class="card-btn">Explore History</div>
+                </div>
+            </div>
+            <div class="card" onclick="window.location.href='/technology'">
+                <div class="card-inner">
+                    <img src="https://cdn-icons-png.flaticon.com/512/9708/9708910.png" alt="Technology" class="card-icon-img">
+                    <h3>Technology</h3>
+                    <p>Explore advancements shaping the future.</p>
+                    <div class="card-btn">Explore Tech</div>
+                </div>
+            </div>
+            <div class="card" onclick="window.location.href='/education'">
+                <div class="card-inner">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3197/3197910.png" alt="Education" class="card-icon-img">
+                    <h3>Education</h3>
+                    <p>Discover systems of learning and knowledge.</p>
+                    <div class="card-btn">Study Japan</div>
+                </div>
+            </div>
+            <div class="card" onclick="window.location.href='/daily-life'">
+                <div class="card-inner">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2853/2853440.png" alt="Daily Life" class="card-icon-img">
+                    <h3>Daily Life</h3>
+                    <p>Convenience, transport, and lifestyle.</p>
+                    <div class="card-btn">Life in Japan</div>
+                </div>
+            </div>
+            <div class="card" onclick="window.location.href='/japanese-language'">
+                <div class="card-inner">
+                    <img src="https://cdn-icons-png.flaticon.com/512/5320/5320914.png" alt="Language" class="card-icon-img">
+                    <h3>Language</h3>
+                    <p>Hiragana, Katakana, and basic greetings.</p>
+                    <div class="card-btn">Start Learning</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Inside Japan Project. Dedicated to deeper understanding.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

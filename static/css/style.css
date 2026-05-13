@@ -1,0 +1,308 @@
+:root {
+    --primary-red: #BC002D;
+    --soft-pink: #FFDDDD;
+    --off-white: #FCFCFC;
+    --dark-text: #1A1A1A;
+    --light-gray: #F0F0F0;
+    --accent-gray: #444444;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fonts */
+@font-face {
+    font-family: 'Ragnar Std Small Caps';
+    src: url('../fonts/RagnarStd-SmallCaps.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Montas Medium';
+    src: url('../fonts/Montas-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Strato Pro SC Book';
+    src: url('../fonts/StratoPro-SCBook.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Strato Pro SC Book', 'Inter', 'Noto Sans JP', sans-serif;
+    background-color: var(--off-white);
+    color: var(--dark-text);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Typography */
+h1,
+h2 {
+    font-family: 'Ragnar Std Small Caps', 'Cinzel', serif;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+h3,
+h4 {
+    font-family: 'Montas Medium', 'Playfair Display', serif;
+    font-weight: 500;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    background: transparent;
+    transition: var(--transition);
+}
+
+nav.scrolled {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(15px);
+    padding: 1rem 5%;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-family: 'Ragnar Std Small Caps', 'Cinzel', serif;
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.logo .black {
+    color: #000;
+}
+
+.logo .red {
+    color: var(--primary-red);
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #000;
+}
+
+.nav-links a.active {
+    color: var(--primary-red);
+}
+
+.nav-links a:hover {
+    color: var(--primary-red);
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 10%;
+    background: linear-gradient(rgba(255, 240, 243, 0.5), rgba(252, 252, 252, 0.5)), url('../images/Mt.Fuji.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: clamp(3.5rem, 10vw, 8rem);
+    margin-bottom: 1rem;
+    color: #fff;
+    line-height: 1.1;
+    font-weight: 800;
+    text-shadow:
+        0 0 15px #fff,
+        0 0 20px var(--primary-red),
+        0 0 25px var(--primary-red);
+}
+
+.hero p {
+    font-family: 'Strato Pro SC Book', serif;
+    font-size: 1.4rem;
+    max-width: 700px;
+    color: var(--accent-gray);
+    margin-bottom: 2.5rem;
+    font-weight: 400;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 1.2rem 2.5rem;
+    background: var(--primary-red);
+    color: white !important;
+    border-radius: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.8rem;
+    box-shadow: 0 10px 30px rgba(188, 0, 45, 0.3);
+    transition: var(--transition);
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(188, 0, 45, 0.4);
+    background: #d00032;
+}
+
+/* Category Grid */
+.categories {
+    padding: 100px 10%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: #FFFFFF;
+    border-radius: 30px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.06);
+    transition: var(--transition);
+    cursor: pointer;
+    padding: 18px; /* Increased padding for a more prominent 'white shell' look */
+    border: 1px solid rgba(0,0,0,0.02);
+    display: flex;
+    overflow: hidden;
+}
+
+.card-inner {
+    background: linear-gradient(180deg, #FFF5F7 0%, #FFFFFF 100%);
+    border-radius: 22px;
+    padding: 3.5rem 1.5rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: var(--transition);
+    border: 1px solid rgba(255, 255, 255, 1);
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 30px 70px rgba(188, 0, 45, 0.12);
+}
+
+.card:hover .card-inner {
+    background: #FFFFFF;
+}
+
+.card-icon-img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 2rem;
+    transition: var(--transition);
+    /* Filter to turn black PNG into #BC002D (Japanese Red) */
+    filter: invert(12%) sepia(95%) saturate(7400%) hue-rotate(345deg) brightness(85%) contrast(105%);
+}
+
+.card:hover .card-icon-img {
+    transform: scale(1.1);
+}
+
+.card h3 {
+    font-family: 'Ragnar Std Small Caps', 'Cinzel', serif;
+    font-size: 1.8rem;
+    margin-bottom: 0.8rem;
+    color: var(--dark-text);
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: var(--accent-gray);
+    margin-bottom: 2rem;
+    line-height: 1.5;
+    max-width: 80%;
+}
+
+.card-btn {
+    padding: 0.9rem 2.2rem;
+    background: linear-gradient(90deg, #BC002D 0%, #D00032 100%);
+    color: white;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    box-shadow: 0 8px 25px rgba(188, 0, 45, 0.4);
+    transition: var(--transition);
+}
+
+.card:hover .card-btn {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(188, 0, 45, 0.4);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 1s ease forwards;
+}
+
+/* Footer */
+footer {
+    padding: 50px 10%;
+    background: var(--dark-text);
+    color: white;
+    text-align: center;
+}
